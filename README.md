@@ -5,4 +5,24 @@
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/vinsmokeVaibhav/Leetcode-Solns/tree/master/1291-sequential-digits) |
+## Hash Table
+|  |
+| ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vinsmokeVaibhav/Leetcode-Solns/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+## String
+|  |
+| ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vinsmokeVaibhav/Leetcode-Solns/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+## Greedy
+|  |
+| ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vinsmokeVaibhav/Leetcode-Solns/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+## Sorting
+|  |
+| ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vinsmokeVaibhav/Leetcode-Solns/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+## Counting
+|  |
+| ------- |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/vinsmokeVaibhav/Leetcode-Solns/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 <!---LeetCode Topics End-->
